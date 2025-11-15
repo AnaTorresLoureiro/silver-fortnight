@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Cloud 2050 — O Futuro Sustentável da Nuvem</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --green-primary: #b7ff64;
+      --green-light: #d6ffad;
+      --green-dark: #1c2d20;
+      --text-light: #f2f2f2;
+      --text-muted: #b9c9b9;
+      --card-bg: rgba(255, 255, 255, 0.08);
+      --blur: blur(6px);
+      --transition: 0.3s ease;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", sans-serif;scroll-behavior: smooth; }
+    body { background: #0f1a13; color: var(--text-light); overflow-x: hidden; }
+    nav { position: fixed; top: 0; width: 100%; padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; backdrop-filter: blur(10px); z-index: 100; }
+    nav ul { display: flex; gap: 30px; list-style: none; }
+    nav ul li a { text-decoration: none; color: var(--text-light); opacity: 0.85; transition: var(--transition); font-size: 1rem; }
+    nav ul li a:hover { opacity: 1; color: var(--green-primary); }
+    .nav-btn { background: var(--green-primary); color: black; padding: 10px 20px; border-radius: 10px; font-weight: bold; text-decoration: none; transition: var(--transition); }
+    .nav-btn:hover { background: var(--green-light); }
+    header { height: 100vh; background: linear-gradient(0deg, rgba(0,0,0,0.5), rgba(0,0,0,0.2)), url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1800&auto=format&fit=crop") center/cover no-repeat; display: flex; justify-content: center; align-items: center; padding: 0 10%; text-align: left; }
+    header .tag { display: inline-block; background: rgba(255, 255, 255, 0.2); padding: 8px 18px; border-radius: 20px; font-size: 0.9rem; margin-bottom: 20px; backdrop-filter: blur(6px); color: var(--green-primary); }
+    header h1 { font-size: 4.5rem; font-weight: 800; line-height: 1.1; }
+    header p { max-width: 500px; font-size: 1.3rem; margin-top: 20px; opacity: 0.9; }
+    .arrow-btn { margin-top: 40px; width: 70px; height: 70px; border-radius: 50%; background: var(--green-primary); display: flex; justify-content: center; align-items: center; color: black; font-size: 2rem; cursor: pointer; transition: var(--transition); }
+    .arrow-btn:hover { transform: translateX(10px); background: var(--green-light); }
+    section { padding: 100px 12%; }
+    h2 { font-size: 2.8rem; margin-bottom: 10px; color: var(--green-light); }
+    .subtitle { font-size: 1.2rem; color: var(--text-muted); margin-bottom: 40px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; }
+    .card { background: var(--card-bg); padding: 30px; border-radius: 20px; backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,0.08); transition: var(--transition); }
+    .card:hover { transform: translateY(-8px); background: rgba(255,255,255,0.12); }
+    .card i { font-size: 2.4rem; margin-bottom: 15px; color: var(--green-light); }
+    .card h3 { margin-bottom: 15px; }
+    .card p { color: var(--text-muted); line-height: 1.5; }
+    .citation { margin-top: 15px; font-size: 0.9rem; color: var(--text-muted); }
+    .video-container { background: var(--card-bg); border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); margin-top: 30px; backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,0.08); }
+    .video-container iframe { width: 100%; height: 400px; border: none; display: block; }
+    footer { background: #0c1410; padding: 60px 10%; text-align: center; }
+    footer p { opacity: 0.6; margin-top: 15px; }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo"><i class="fas fa-leaf" style="font-size: 1.8rem; color: var(--green-primary);"></i></div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#problemas">Problemas</a></li>
+      <li><a href="#futuro">2050</a></li>
+      <li><a href="#ods">ODS</a></li>
+      <li><a href="#refs">Referências</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div>
+      <div class="tag">Investigando o futuro da nuvem</div>
+      <h1>Nuvem Verde<br>para 2050</h1>
+      <p>Uma visão sustentável para a computação em nuvem, repensando datacenters, energia e poder digital.</p>
+    </div>
+  </header>
+
+  <section id="problemas">
+    <h2>Os Desafios da Nuvem Atual</h2>
+    <p class="subtitle">Monopólio, energia, água e riscos físicos reais</p>
+
+    <div class="grid">
+      <div class="card">
+        <i class="fas fa-server"></i>
+        <h3>Concentração de Poder</h3>
+        <p>As principais provedoras (AWS, Google, Microsoft) dominam a infraestrutura global da nuvem, criando vulnerabilidades sistêmicas quando falham.</p>
+        <div class="citation">Fonte: Synergy Research Group, estudo de mercado</div>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-water"></i>
+        <h3>Uso Massivo de Água</h3>
+        <p>Data centers gigantescos consomem enormes volumes de água para refrigeração, gerando tensões em regiões já afetadas por escassez hídrica.</p>
+        <div class="citation">
+          Fonte: BBC – “Os transtornos causados pelos data centers gigantes … consomem enormes quantidades de água”  
+          (<a href="https://www.bbc.com/news/articles/cy8gy7lv448o" target="_blank" style="color: var(--text-light); text-decoration: underline;">Leia aqui</a>)
+        </div>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-fire"></i>
+        <h3>Risco Físico Real</h3>
+        <p>Mesmo em nuvem, data centers sofrem com incêndios e falhas físicas — como no data center da Equinix no Brasil, em 2025.</p>
+        <div class="citation">Fonte: DataCenterDynamics (DCD) — “Data centers falham: Alerta de incêndio…”</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Relatórios e Dados Cruciais</h2>
+    <p class="subtitle">Estudos que embasam a urgência de uma nuvem mais verde</p>
+
+    <div class="grid">
+      <div class="card">
+        <i class="fas fa-bolt"></i>
+        <h3>Consumo Energético</h3>
+        <p>A IEA estima que data centers já usam cerca de 1,5 % da eletricidade global — e o crescimento da IA pode dobrar essa demanda.</p>
+        <div class="citation"><a href="https://www.abc.net.au/news/2025-05-20/data-centre-growth-energy-water-internet-future/105089876" target="_blank" style="color: var(--text-light);">Relatório IEA (via ABC News)</a></div>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-leaf"></i>
+        <h3>Eficiência e Sustentabilidade</h3>
+        <p>Estudo acadêmico propõe uma arquitetura de nuvem eficiente e sustentável, com alocação inteligente de cargas e uso de energia renovável.</p>
+        <div class="citation"><a href="https://arxiv.org/abs/2303.10572" target="_blank" style="color: var(--text-light);">Pesquisa de Buyya et al. (2023)</a></div>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-globe"></i>
+        <h3>Impacto Ambiental na Era da IA</h3>
+        <p>Análise sobre o consumo de energia e emissões de data centers nos EUA motivado pelo crescimento da inteligência artificial.</p>
+        <div class="citation"><a href="https://arxiv.org/abs/2411.09786" target="_blank" style="color: var(--text-light);">Estudo de Guidi, Dominici et al. (2024)</a></div>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-code"></i>
+        <h3>Gestão de Data Center Sustentável</h3>
+        <p>Técnicas e boas práticas como virtualização, desligamento de servidores ociosos e resfriamento otimizado para reduzir o impacto.</p>
+        <div class="citation"><a href="https://revistas.anchieta.br/index.php/RevistaUbiquidade/article/download/1006/890/" target="_blank" style="color: var(--text-light);">Artigo de TI Verde</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="futuro">
+    <h2>Visão para 2050</h2>
+    <p class="subtitle">Nossa proposta para uma nuvem verdadeiramente verde e distribuída</p>
+
+    <div class="grid">
+      <div class="card">
+        <i class="fas fa-network-wired"></i>
+        <h3>Micro-nuvens Locais</h3>
+        <p>Cidades, universidades e empresas criam clusters de computação locais, reduzindo latência e transferência global.</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-solar-panel"></i>
+        <h3>Energia Renovável</h3>
+        <p>Infraestrutura alimentada por solar e eólica, com reaproveitamento térmico para aquecimento urbano.</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-brain"></i>
+        <h3>IA para Eficiência</h3>
+        <p>Algoritmos inteligentes preveem demanda, desligam recursos ociosos e otimizam o uso energético.</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-recycle"></i>
+        <h3>Reutilização de Calor</h3>
+        <p>Calor gerado por servidores alimenta sistemas de aquecimento em prédios ao redor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ods">
+    <h2>Alinhamento aos ODS</h2>
+    <p class="subtitle">Como a Green Cloud 2050 contribui para os objetivos globais</p>
+
+    <div class="grid">
+      <div class="card"><h3>ODS 7</h3><p>Energia limpa e renovável nas micro-nuvens.</p></div>
+      <div class="card"><h3>ODS 9</h3><p>Infraestrutura inovadora e sustentável.</p></div>
+      <div class="card"><h3>ODS 12</h3><p>Produção tecnológica responsável.</p></div>
+      <div class="card"><h3>ODS 13</h3><p>Ação climática por meio da redução de emissões.</p></div>
+    </div>
+  </section>
+
+  <section id="refs">
+    <h2>Referências</h2>
+    <p class="subtitle">Fontes e artigos que fundamentam essa visão</p>
+    <ul style="list-style-type: none; line-height: 1.8; font-size: 0.95rem; opacity: 0.9;">
+      <li><a href="https://www.bbc.com/news/articles/cy8gy7lv448o" target="_blank" style="color: var(--text-light);">BBC – “Os transtornos causados pelos data-centers gigantes … água”</a></li>
+      <li><a href="https://arxiv.org/abs/2303.10572" target="_blank" style="color: var(--text-light);">“Energy-Efficiency and Sustainability in New Generation Cloud Computing” – Buyya et al.</a></li>
+      <li><a href="https://arxiv.org/abs/2411.09786" target="_blank" style="color: var(--text-light);">“Environmental Burden of United States Data Centers in the AI Era” – Guidi, Dominici et al.</a></li>
+      <li><a href="https://www.abc.net.au/news/2025-05-20/data-centre-growth-energy-water-internet-future/105089876" target="_blank" style="color: var(--text-light);">Relatório da IEA via ABC News sobre energia e água em data centers</a></li>
+      <li><a href="https://revistas.anchieta.br/index.php/RevistaUbiquidade/article/download/1006/890/" target="_blank" style="color: var(--text-light);">“Boas práticas em Data Center para uso de energia” – artigo acadêmico de TI Verde</a></li>
+      <li><a href="https://www.opovo.com.br/agencia/bbc/2025/07/23/os-transtornos-causados-pelos-data-centers-gigantes-que-sao-base-de-vida-online-mas-consomem-enormes-quantidades-de-agua.html" target="_blank" style="color: var(--text-light);">O Povo / BBC – versão nacional da reportagem sobre consumo hídrico</a></li>
+      <li><a href="https://www.pos.cps.sp.gov.br/files/artigo/file/690/ed363acfa3120e630b1dfddd89028b8d.pdf" target="_blank" style="color: var(--text-light);">Artigo TI Verde – Governança e eficiência energética em data centers</a></li>
+      <li><a href="https://www.esginside.com.br/2025/04/14/sustentabilidade-e-servico-de-nuvem-o-caminho-para-um-futuro-verde/" target="_blank" style="color: var(--text-light);">ESG Inside – Sustentabilidade em serviços de nuvem</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <i class="fas fa-seedling" style="font-size: 2rem; color: var(--green-primary);"></i>
+    <p>Green Cloud 2050 — Tecnologia conectada ao planeta</p>
+    <p>© 2025 — Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
